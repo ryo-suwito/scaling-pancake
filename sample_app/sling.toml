@@ -1,0 +1,4 @@
+[app]
+name = "sample_app"
+routes = "app/routes"
+upstreams = "configs/upstreams.json"

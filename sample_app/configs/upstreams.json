@@ -1,0 +1,10 @@
+{
+  "services": {
+    "example": {
+      "read": [
+        "https://httpbin.org/get"
+      ],
+      "write": "https://httpbin.org/post"
+    }
+  }
+}
